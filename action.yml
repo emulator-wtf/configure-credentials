@@ -10,6 +10,6 @@ branding:
 runs:
   using: composite
   steps:
-    - uses: emulator-wtf/actions/configure-credentials@761b2b1f718a16473e01b0bcf0e7a7bc96d73905 # v1.2.7
+    - uses: emulator-wtf/actions/configure-credentials@4d70e10afc72efbf6d7c68ed1d0a7480a0069f21 # v1.3.0
       with:
         oidc-configuration-id: ${{ inputs.oidc-configuration-id }}
